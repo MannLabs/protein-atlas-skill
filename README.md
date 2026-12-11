@@ -46,6 +46,6 @@ uv run --python 3.12 --with duckdb --with pytest pytest protein-atlas/tests -q
 
 - This software: Mann M. protein-atlas-skill: the Human Protein Atlas as a local database for AI coding agents. Zenodo, 2026. https://doi.org/10.5281/zenodo.24583185 (all versions; v1.0.1 is 10.5281/zenodo.24635175, v1.0.0 is 10.5281/zenodo.24583186).
 - Human Protein Atlas, proteinatlas.org (data under CC BY 4.0; state the atlas version you used).
-- Weiss C, …, Mann M. A cell type-resolved proteomic atlas of the human body. bioRxiv, 2026.
+- Weiss C, …, Mann M. A cell type-resolved proteomic atlas of the human body. bioRxiv, 2026. https://www.biorxiv.org/content/10.64898/2026.11.30.770119v1
 
 Code under the Apache License 2.0. This repository contains no data.

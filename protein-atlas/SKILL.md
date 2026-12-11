@@ -27,7 +27,7 @@ If the snapshot is missing, run `hpa_snapshot.py` first. For one gene's full cur
 Skill version 1.0.1 (28-Nov-2026): atlas version note; IHC "small intestine" mapped to ileum and jejunum (`ihc_ms_tissue`, tested).
 
 ## Our data in the atlas
-Entered in HPA 25.1 (25-May-2026). Source: Weiss C et al., "A cell type-resolved proteomic atlas of the human body" (bioRxiv, May 2026). One healthy female donor.
+Entered in HPA 25.1 (25-May-2026). Source: Weiss C et al., "A cell type-resolved proteomic atlas of the human body" (bioRxiv, May 2026, https://www.biorxiv.org/content/10.64898/2026.11.30.770119v1). One healthy female donor.
 
 **Atlas version.** Weiss et al. analyzed HPA 25.1; the snapshot is the version `hpa.py info` reports (26.0 when this was written). Trends hold, but exact numbers can differ from the paper. Never compare a snapshot number one to one with a number in the paper; when you put them side by side, name both versions.
 
